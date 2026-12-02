@@ -1,0 +1,6 @@
+Sweet Sips website files
+
+1. Unzip this archive.
+2. Upload the contents of the unzipped folder to the top level of your GitHub repository.
+3. Do not upload a .env file. Add PayPal environment values privately in Render.
+4. Keep Render Root Directory blank when package.json is at the repository top level.
